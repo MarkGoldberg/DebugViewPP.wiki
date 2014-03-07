@@ -52,6 +52,7 @@ Once you have it, **how to find it again**
 				□ C:\SV\Clarion9\Bin> TYPE Clarion90.red | C:\Bin\DebugView++
 				□ https://github.com/djeedjay/DebugViewPP   shows an example of a port or service feeding it.
 
+[ http://www.cplusplus.com/reference/regex/ECMAScript/](http://www.cplusplus.com/reference/regex/ECMAScript/)
 
 but I use '**DBGVIEWCLEAR**' in my programs to clear DbgView, I'm gonna miss that.
 No you wont, that works too.

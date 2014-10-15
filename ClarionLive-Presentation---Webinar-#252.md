@@ -65,7 +65,7 @@ No you wont, that works too.
 	
 ### So what's BAD about it ? ###
 
-I have found that clicking on the '+' to add a new view will crash the current precompiled version V1.1.0.14 (Jan 20, 2014)
+**FIXED** :: I have found that clicking on the '+' to add a new view will crash the current precompiled version V1.1.0.14 (Jan 20, 2014)
 
 Workaround: just use File.NewView (CTRL+N) instead
 

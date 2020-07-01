@@ -40,6 +40,7 @@ Once you have it, **how to find it again**
 				□ So can alter filtering, and see PREVIOUS messages
 		• TABBED Views
 			§ This is a killer feature, that I had no idea that I wanted
+			§ **Hidden Feature** ... create a Tabbed view by selecting File then New Tab and defining a Filter
 			§ Multiple tabs, each with it's:
 				□ Own Set of columns - meh
 				□ Own Set of Filters & Highlights
